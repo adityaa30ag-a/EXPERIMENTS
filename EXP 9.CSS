@@ -57,5 +57,6 @@ body {
             .product-container {
                 grid-template-columns: 1fr;
             }
+
             
         }
